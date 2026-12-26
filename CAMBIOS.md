@@ -66,3 +66,5 @@ La versión es `2.7.0-xmcotapc.4` para que el juego en línea de cps2recomp nunc
   `games/xmcota/src/modes.cpp`).
 - **Color Edit, sonidos** — solo la música y los del menú: los golpes de quien pelea sin verse ya no se oyen
   (`fight/marvel.cpp`, `runtime/console.h`, `src/console.cpp` del juego).
+
+**25 de diciembre de 2026, noche** — GitHub publica las versiones en Releases (`.github/workflows/compilar.yml`, `.github/release.md`).

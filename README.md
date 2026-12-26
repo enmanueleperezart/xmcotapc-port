@@ -7,6 +7,8 @@ funcionar en un PC es suyo y de quienes colaboran en ese proyecto ([créditos](#
 
 **Este proyecto no incluye el juego.** Necesitas tu propia copia de la ROM y no se ofrece ayuda para conseguirla.
 
+**[Descargar para Mac, Windows o Linux](https://github.com/enmanueleperezart/xmcotapc-port/releases/latest)**, sin compilar nada. Ahí mismo dice qué archivos pide y cómo se abre.
+
 ## Qué añade esta versión
 
 - **Menús de consola** con la letra y los sonidos del propio juego: Arcade, Versus, Survival, Training, Color Edit y
@@ -100,6 +102,9 @@ aplicaciones. La versión que compila GitHub funciona en distribuciones con glib
 
 Con el proyecto en GitHub: pestaña **Actions** → **Compilar** → **Run workflow**. GitHub compila las tres versiones con
 `--sin-rom` y las deja como descargas al final de esa página. No necesita las ROMs.
+
+Si además escribes un número en **Versión**, como `1.0.0`, las publica en **Releases** cuando las tres hayan salido bien. El texto que
+las acompaña está en `.github/release.md`.
 
 ## Controles
 
