@@ -68,3 +68,5 @@ La versión es `2.7.0-xmcotapc.4` para que el juego en línea de cps2recomp nunc
   (`fight/marvel.cpp`, `runtime/console.h`, `src/console.cpp` del juego).
 
 **25 de diciembre de 2026, noche** — GitHub publica las versiones en Releases (`.github/workflows/compilar.yml`, `.github/release.md`).
+
+**26 de diciembre de 2026** — compila otra vez en Windows: dos nombres de `video/see_through.h` son palabras reservadas de sus cabeceras.
