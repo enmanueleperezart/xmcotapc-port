@@ -1,0 +1,6 @@
+Pon aquí tus archivos antes de compilar:
+
+  xmcota.zip   (X-Men: Children of the Atom, Europe 950331)
+  xmcota.key   (su clave)
+
+Git los ignora: nunca se suben.
