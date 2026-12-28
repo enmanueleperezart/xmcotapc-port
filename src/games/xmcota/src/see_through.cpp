@@ -22,6 +22,8 @@ void SeeThroughBeforeFrame(Machine &machine) {
 }
 
 void RegisterSeeThrough() {
+    // (Magneto: his rays and dots are drawn as they came, though parts of them look like a mesh)
+    native_video::MeshTiles::LeftAlone() = {{0x20000, 0x23D6F}};
     // (what the life bars have lost, a piece for each pixel of it: the first ones are three dots wide, or two, or one)
     native_video::MeshTiles::KnownOnes().push_back({0x16C00, 0x16C2F, 8});
     TheGame().features.push_back({"soft_shadows", "Display", "See-through shadows",

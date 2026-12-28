@@ -75,3 +75,13 @@ La versión es `2.7.0-xmcotapc.4` para que el juego en línea de cps2recomp nunc
 
 - **Juggernaut** — las sombras de su segundo traje: las líneas de los dedos eran más claras que las manos y dos marrones de
   la armadura eran casi el mismo. Cambian tres colores (`games/xmcota/src/colours.cpp`).
+- **Color Edit, sin SIZE** — el personaje se ve siempre a su tamaño (`fight/colour_editor.cpp`, `port/menu.cpp`).
+- **Color Edit** — sin la fila MOTION: el personaje se queda en su pose de espera. Las listas de animaciones del juego
+  tienen muchas entradas rotas (`fight/colour_editor.cpp`, `port/menu.cpp`).
+- **Color Edit, a la izquierda** — el panel pasa a la izquierda y el personaje se queda a la derecha, mirando hacia el panel
+  (`fight/colour_editor.cpp`, `model/model.cpp`).
+- **Transparencias** — las mallas de puntos se cierran enteras: el borde de los destellos y golpes, el polvo, las barras y las
+  cajas de texto (`video/see_through.h`).
+- **Magneto** — sus rayos, puntos y estelas se dejan como en el arcade: TRANSPARENCY ya no los toca.
+- **Sombras del fondo marino** — en el holograma submarino de la Danger Room, las sombras de la raya y de los peces sobre el
+  suelo son negras y translúcidas, como las de los luchadores (`video/see_through.h`, `SeaShadows`).
