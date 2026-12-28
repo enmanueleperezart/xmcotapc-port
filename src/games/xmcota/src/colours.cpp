@@ -26,8 +26,34 @@ namespace {
     uint32_t SetAddress(int number, int set) {
         return Base(number) + static_cast<uint32_t>(set) * kColourSetSize;
     }
+    // Juggernaut's second suit: its skin and armour are darker than the first's and its shadows were left as they were, so
+    // the lines of his fingers are lighter than his hands, and two browns of his armour are nearly the same. The two
+    // colours of the lines and the darker brown go down with the rest. Changed before the colours are kept as the game's
+    // own, so the colour editor's too are these; the players' files go over them as ever
+    void JuggernautsShadows() {
+        constexpr int kJuggernaut = 10;
+        struct Shade {
+            uint32_t colour;
+            uint16_t was, is;
+        };
+        static constexpr Shade kShades[] = {{5, 0x0D93, 0x0A62}, {6, 0x0A61, 0x0741}, {10, 0x0832, 0x0621}};
+        const uint32_t first = SetAddress(kJuggernaut, 1) - 2; // (colours counted from 1)
+        for (const Shade &s : kShades) {
+            const uint8_t *p = Program(first + s.colour * 2);
+            if ((((p[0] << 8) | p[1]) & 0x0FFF) != s.was) {
+                return;
+            }
+        }
+        for (const Shade &s : kShades) {
+            uint8_t *p = Program(first + s.colour * 2);
+            p[0] = static_cast<uint8_t>((p[0] & 0xF0) | (s.is >> 8));
+            p[1] = static_cast<uint8_t>(s.is);
+        }
+    }
+
     // (every character's sets: Psylocke's to Wolverine's one after another, then Silver Samurai's and Akuma's)
     std::vector<colours::Range> Ranges() {
+        JuggernautsShadows();
         return {{Base(1), Base(0) + kColourSetsEach * kColourSetSize}, {Base(7), Base(12) + kColourSetsEach * kColourSetSize}};
     }
 
